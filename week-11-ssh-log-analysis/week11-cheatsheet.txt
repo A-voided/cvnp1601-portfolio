@@ -1,0 +1,27 @@
+Week 11 SSH Log Analysis Cheatsheet
+
+Check SSH logs:
+journalctl -u ssh --no-pager
+sudo tail -50 /var/log/auth.log
+
+Find failed password attempts:
+grep "Failed password"
+grep -E "Failed password|Invalid user"
+
+Count matching lines:
+grep -c "Failed password"
+
+Exclude matching lines:
+grep -v "pattern"
+
+Check log fields:
+awk '{print NF}'
+awk '{print $11}'
+
+Find source IP addresses:
+awk '{for (i=1; i<=NF; i++) if ($i=="from") {print $(i+1); break}}'
+
+Rank failed SSH attempts by IP:
+journalctl -u ssh --no-pager | grep "Failed password" | awk '{for (i=1; i<=NF; i++) if ($i=="from") {print $(i+1); break}}' | sort | uniq -c | sort -rn | head -10
+
+Sort puts matching IPs together so uniq -c can count them correctly.

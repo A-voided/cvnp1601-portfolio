@@ -187,3 +187,16 @@ Troubleshooting documentation
 AI Use
 
 AI was used as a learning aid to help understand commands and troubleshoot problems.
+
+Week 11 portfolio card 
+I can analyze SSH logs using grep, awk, sort, and uniq to count failed login attempts, rank source IPs, 
+and identify possible security issues.
+AI Tool Use
+
+AI Usage
+I used AI to help understand the SSH log commands and
+troubleshoot my pipeline. I verified the log results,
+checked the AWK fields, and ran both the working and
+broken pipelines myself. I can explain how sort puts
+matching IP addresses together so uniq -c can count
+them correctly without AI help.

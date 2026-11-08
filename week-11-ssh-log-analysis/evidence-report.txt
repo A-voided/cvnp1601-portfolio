@@ -1,0 +1,33 @@
+=== CVNP1601-W11 Evidence Report ===
+Generated : 2026-11-05 18:35:10
+Host      : cvnp1606lab
+Week      : 11
+Folder    : /home/james/cvnp1601-portfolio/week-11-ssh-log-analysis
+
+[LOG SOURCE — auth.log presence]
+  /var/log/auth.log present (15988 bytes)
+
+[SSH JOURNAL UNIT — journalctl -u ssh/sshd]
+  unit 'ssh' returned entries:
+    Nov 05 17:22:44 cvnp1606lab systemd[1]: Started ssh.service - OpenBSD Secure Shell server.
+    Nov 05 17:22:44 cvnp1606lab sshd[16835]: Accepted publickey for james from 192.168.126.1 port 51135 ssh2: ED25519 SHA256:YHM5AAT+VO1F5OX7QS3ev//G6xqYZcJ/aMnzA8qSrZc
+    Nov 05 17:22:44 cvnp1606lab sshd[16835]: pam_unix(sshd:session): session opened for user james(uid=1000) by james(uid=0)
+    Nov 05 17:54:31 cvnp1606lab sshd[17112]: Invalid user fakeuser from 127.0.0.1 port 34292
+    Nov 05 17:54:31 cvnp1606lab sshd[17112]: Connection closed by invalid user fakeuser 127.0.0.1 port 34292 [preauth]
+
+[FAILED PASSWORD COUNT — live sanity check]
+  grep -c "Failed password" /var/log/auth.log => 3
+
+[REQUIRED FILES]
+  README.md : NOT FOUND
+  week1-cheatsheet.txt : NOT FOUND
+  attack-summary.md : FOUND (516 bytes)
+  tech-lead-note.md : FOUND (791 bytes)
+  troubleshooting-narrative.md : FOUND (730 bytes)
+  week11-diagnosis.md : FOUND (2368 bytes)
+
+[SECRET SCAN]
+  No obvious secret/token patterns detected. Still manually review every file before committing.
+
+Commit this file (evidence-report.txt) to your GitHub repo under week11-ssh-log-analysis/.
+Screenshots of pipeline evidence are not checked above (binary/non-deterministic filenames) but are still required per the Submission Checklist.
