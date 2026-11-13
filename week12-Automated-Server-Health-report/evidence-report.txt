@@ -1,0 +1,52 @@
+=== CVNP1601-W12 Evidence Report ===
+Generated : 2026-11-13 22:13:16
+Host      : cvnp1606lab
+Week      : 12
+Folder    : /home/james/cvnp1601-portfolio/week12-Automated-Server-Health-report
+
+[HEALTH_REPORT.SH — sanity check]
+  health_report.sh NOT FOUND in /home/james/cvnp1601-portfolio/week12-Automated-Server-Health-report
+
+[CRON SCHEDULE — crontab -l]
+  crontab -l output:
+    # Edit this file to introduce tasks to be run by cron.
+    # 
+    # Each task to run has to be defined through a single line
+    # indicating with different fields when the task will be run
+    # and what command to run for the task
+    # 
+    # To define the time you can provide concrete values for
+    # minute (m), hour (h), day of month (dom), month (mon),
+    # and day of week (dow) or use '*' in these fields (for 'any').
+    # 
+    # Notice that tasks will be started based on the cron's system
+    # daemon's notion of time and timezones.
+    # 
+    # Output of the crontab jobs (including errors) is sent through
+    # email to the user the crontab file belongs to (unless redirected).
+    # 
+    # For example, you can run a backup of all your user accounts
+    # at 5 a.m every week with:
+    # 0 5 * * 1 tar -zcf /var/backups/home.tgz /home/
+    # 
+    # For more information see the manual pages of crontab(5) and cron(8)
+    # 
+    # m h  dom mon dow   command
+    0 2 * * 0 /home/james/scripts/disk_report.sh >> /home/student/logs/disk_report_cron.log 2>&1
+    PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+    0 6 * * * /home/james/scripts/health_report.sh >> /home/james/reports/health_cron.log 2>&1
+
+[REQUIRED FILES]
+  README.md : NOT FOUND
+  week1-cheatsheet.txt : NOT FOUND
+  health_report.sh : NOT FOUND
+  tech-lead-note.md : NOT FOUND
+  troubleshooting-narrative.md : NOT FOUND
+  week12-diagnosis.md : FOUND (1665 bytes)
+
+[SECRET SCAN]
+  WARNING: possible secret/token pattern found in collect.sh — review before committing (pattern: aws_secret_access_key)
+
+Commit this file (evidence-report.txt) to your GitHub repo under week12-health-report/.
+Screenshots of manual baseline, cron, and report output are not checked above (binary/non-deterministic
+filenames) but are still required per the Submission Checklist.

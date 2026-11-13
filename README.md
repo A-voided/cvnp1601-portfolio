@@ -200,3 +200,13 @@ checked the AWK fields, and ran both the working and
 broken pipelines myself. I can explain how sort puts
 matching IP addresses together so uniq -c can count
 them correctly without AI help.
+
+Week 12
+I built an automated Linux health report script that logs hostname, timestamp, disk, inode, memory, load, vmstat, 
+and listening-port metrics to timestamped files on a daily cron schedule.
+
+AI Use Statement
+I used Google's AI during this lab to test its capabilities while
+structuring my bash script, troubleshooting cron scheduling and tail
+command syntax, and drafting my documentation, verifying all commands
+and outputs directly on my lab VM.

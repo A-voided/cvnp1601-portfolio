@@ -1,0 +1,15 @@
+=== Production Scripting & Automation Standards ===
+- Week 5: Script header block and WHY comments | Evidence: head -n 20 ~/scripts/health_report.sh
+- Week 6: Executable permission (700) verified | Evidence: ls -la ~/scripts/health_report.sh (-rwx------)
+- Week 8: Timestamped log output for scheduled automation | Evidence: ls -la ~/reports/health_*.log and crontab -l
+- Week 9: journalctl capture before service restart | Evidence: journalctl -u <service> prior to restart
+- Week 10: Network state capture before changes | Evidence: ss -tlnp baseline output in health_report.sh
+- Week 12: Hostname and timestamp in report output header | Evidence: head -n 5 ~/reports/health_*.log
+
+Standards Summary:
+My health_report.sh script meets all applicable production standards by pairing clear documentation with reliable automation. 
+It includes a shebang, descriptive header block, and WHY comments explaining its logic (Week 5), along with strict 700 permissions 
+verified via ls -la (Week 6). 
+When executed on schedule by cron, it dynamically creates its target directory, writes to uniquely timestamped log files, 
+and prints both the hostname and execution date at the top of each report (Weeks 8 and 12), 
+while capturing listening network sockets via ss -tlnp to maintain full system visibility (Week 10).
