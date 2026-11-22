@@ -1,0 +1,62 @@
+CVNP1601-W13-013 Post Incident Report
+
+Hostname: cvnp1606lab
+Date: November 21, 2026
+
+Incident Summary
+
+This lab involved checking an nginx service failure, simulated disk pressure, and website directory ownership. Each issue was checked 
+and handled separately. Evidence was collected before making repairs.
+
+Triage Order
+
+1. Checked nginx service failure and journal logs.
+2. Checked available storage and identified the largest files.
+3. Checked website directory ownership and HTTP response.
+
+Issue 1 - Nginx Service Failure
+
+Root Cause:
+The listen directive in /etc/nginx/sites-enabled/default contained "eighty" instead of port 80.
+
+Fix Commands:
+sudo nano /etc/nginx/sites-enabled/default
+sudo nginx -t
+sudo systemctl restart nginx
+
+Verification:
+nginx configuration test was successful.
+systemctl is-active nginx returned active.
+
+Issue 2 - Disk Pressure
+
+Root Cause:
+A 500 MiB test file was created in /var/log to simulate storage pressure.
+
+Fix Commands:
+sudo truncate -s 0 /var/log/testfill.img
+
+Verification:
+The test file was reduced to 0 bytes.
+Available space returned from 5.5 GB to 6.0 GB.
+
+Issue 3 - Website Ownership
+
+Root Cause:
+The website directory ownership was changed to root:root during testing. However, the website continued responding with HTTP 200 OK 
+because existing permissions allowed nginx to read the files.
+
+Fix Commands:
+sudo chown -R root:root /var/www/html
+sudo chown -R www-data:www-data /var/www/html
+
+Verification:
+Directory and website file ownership were restored to www-data:www-data.
+curl -I http://localhost returned HTTP 200 OK.
+
+Incident Handling Notes
+
+I collected service logs before repairing nginx and checked available storage before creating the test file. Each issue was handled 
+separately and verified before moving forward. I avoided broad permission changes and documented when an expected failure did not occur.
+
+Resolution time estame 30-45 mins 

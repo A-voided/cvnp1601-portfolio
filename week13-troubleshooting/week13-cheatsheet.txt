@@ -1,0 +1,44 @@
+Week 13 - Incident Response
+
+Triage priority
+- Check the most important problem first
+- Collect evidence before making changes
+- Check logs and status before restarting services
+- Make sure each issue is fixed before moving on
+
+One change at a time
+- Find the cause before changing anything
+- Make one change
+- Test the result
+- Move on only after verifying it
+
+Exit status codes
+0 = Command completed successfully
+1 = General error
+126 = Command found but cannot execute
+127 = Command not found
+137 = Process killed with SIGKILL
+143 = Process stopped with SIGTERM
+
+truncate vs rm
+- truncate empties a file but keeps the file in place
+- rm removes the file name
+- Truncate can be useful for active logs because a process may still have the file open
+
+lsof
+- Shows which processes have files open
+- Useful for checking whether a log or file is still being used
+- Can help find why disk space is not being released
+
+Post-incident report
+- Hostname and timestamp
+- What happened
+- Order of troubleshooting
+- Root cause of each issue
+- Commands used to fix the issues
+- Verification results
+- Estimated time to resolve
+
+This workflow will help with Docker and Ansible because it teaches me to check logs, find problems, 
+and collect evidence before making changes. With Docker I can use logs to figure out what is going wrong with a container. 
+With Ansible I can check what changes were made and verify that deployments worked correctly.

@@ -1,0 +1,47 @@
+Hostname: cvnp1606lab
+Date: Fri Nov 13 08:36:01 PM UTC 2026
+
+Disk:
+Filesystem                         Size  Used Avail Use% Mounted on
+tmpfs                              790M  1.6M  788M   1% /run
+/dev/mapper/ubuntu--vg-ubuntu--lv  9.8G  3.4G  6.0G  36% /
+tmpfs                              3.9G     0  3.9G   0% /dev/shm
+tmpfs                              5.0M     0  5.0M   0% /run/lock
+/dev/sda2                          1.8G  200M  1.5G  13% /boot
+tmpfs                              790M   12K  790M   1% /run/user/1000
+
+Inodes:
+Filesystem                         Inodes  IUsed   IFree IUse% Mounted on
+tmpfs                             1010435    870 1009565    1% /run
+/dev/mapper/ubuntu--vg-ubuntu--lv  655360 137627  517733   22% /
+tmpfs                             1010435      1 1010434    1% /dev/shm
+tmpfs                             1010435      3 1010432    1% /run/lock
+/dev/sda2                          116160    321  115839    1% /boot
+tmpfs                              202087     32  202055    1% /run/user/1000
+
+Memory:
+               total        used        free      shared  buff/cache   available
+Mem:           7.7Gi       513Mi       7.2Gi       1.5Mi       265Mi       7.2Gi
+Swap:             0B          0B          0B
+
+Load:
+8
+ 20:36:01 up 5 min,  1 user,  load average: 0.00, 0.00, 0.00
+
+vmstat:
+procs -----------memory---------- ---swap-- -----io---- -system-- -------cpu-------
+ r  b   swpd   free   buff  cache   si   so    bi    bo   in   cs us sy id wa st gu
+ 0  0      0 7532516  19576 252060    0    0   741    79  449    0  0  0 100  0  0  0
+ 0  0      0 7532516  19576 252064    0    0     0     0  143   92  0  0 100  0  0  0
+ 0  0      0 7532516  19576 252064    0    0     0     0   80   76  0  0 100  0  0  0
+ 0  0      0 7532516  19576 252064    0    0     0     0   77   77  0  0 100  0  0  0
+ 0  0      0 7532516  19576 252064    0    0     0     0   59   61  0  0 100  0  0  0
+
+Listening Services:
+State  Recv-Q Send-Q Local Address:Port Peer Address:PortProcess
+LISTEN 0      4096      127.0.0.54:53        0.0.0.0:*          
+LISTEN 0      4096         0.0.0.0:22        0.0.0.0:*          
+LISTEN 0      511          0.0.0.0:80        0.0.0.0:*          
+LISTEN 0      4096   127.0.0.53%lo:53        0.0.0.0:*          
+LISTEN 0      4096            [::]:22           [::]:*          
+LISTEN 0      511             [::]:80           [::]:*          

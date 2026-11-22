@@ -210,3 +210,16 @@ I used Google's AI during this lab to test its capabilities while
 structuring my bash script, troubleshooting cron scheduling and tail
 command syntax, and drafting my documentation, verifying all commands
 and outputs directly on my lab VM.
+
+Week 13 portfolio card
+I can troubleshoot Linux service, disk space, and ownership problems
+by checking evidence, fixing one issue at a time, and verifying results.
+
+AI Tool Use
+
+AI Usage
+I used AI to help understand troubleshooting commands and organize my
+documentation. I verified the commands and results myself on my lab VM.
+I can explain how journalctl helped find the nginx error, how truncate
+cleared the test file, and why the website still worked after ownership
+was changed.
