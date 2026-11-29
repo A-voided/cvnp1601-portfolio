@@ -215,11 +215,21 @@ Week 13 portfolio card
 I can troubleshoot Linux service, disk space, and ownership problems
 by checking evidence, fixing one issue at a time, and verifying results.
 
-AI Tool Use
-
 AI Usage
 I used AI to help understand troubleshooting commands and organize my
 documentation. I verified the commands and results myself on my lab VM.
 I can explain how journalctl helped find the nginx error, how truncate
 cleared the test file, and why the website still worked after ownership
 was changed.
+
+Week 14 portfolio card
+I can deploy and manage Docker containers by setting up images, port
+mappings, named volumes, and restart policies, then checking logs and
+testing services to make sure they work.
+
+AI Usage
+I used AI to help understand Docker commands, troubleshoot container
+settings, and organize my documentation. I verified the commands and
+results myself on my lab VM. I can explain how Docker port mapping
+worked, why the named volume was used, and how an application listening
+on 127.0.0.1 can prevent outside connections from reaching it.

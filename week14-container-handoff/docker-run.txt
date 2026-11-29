@@ -1,0 +1,31 @@
+Pull the pinned Nginx image
+
+
+Deployment instructions
+
+See docker-run.txt for the full image pull, volume creation, and container deployment commands.
+
+
+
+sudo docker pull nginx:1.25-alpine
+
+Create the named volume
+
+sudo docker volume create helpdesk-data
+
+Run the container
+
+sudo docker run -d \
+  --name helpdesk-web \
+  --restart unless-stopped \
+  -p 8080:80 \
+  -v helpdesk-data:/usr/share/nginx/html \
+  nginx:1.25-alpine
+
+Verify the container
+
+sudo docker ps --filter name=helpdesk-web
+
+Test the website
+
+curl -I http://localhost:8080
