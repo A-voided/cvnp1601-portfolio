@@ -1,0 +1,31 @@
+=== CVNP1601-W15 Evidence Report ===
+Generated : 2026-12-06 16:59:58
+Host      : cvnp1606lab
+Week      : 15
+Folder    : /home/james/cvnp1601-portfolio/week15-ansible-setup
+
+[ANSIBLE AVAILABILITY — ansible --version]
+  ansible [core 2.16.3]
+
+[INVENTORY SCOPE — ansible-inventory --list]
+  inventory.ini parsed successfully (see committed file for full group detail)
+
+[PLAYBOOK SYNTAX — ansible-playbook --syntax-check]
+  syntax-check passed
+
+[REQUIRED FILES]
+  README.md : FOUND (3566 bytes)
+  inventory.ini : FOUND (43 bytes)
+  site.yml : FOUND (756 bytes)
+  reports/first_run.txt : FOUND (788 bytes)
+  reports/second_run.txt : FOUND (783 bytes)
+  tech-lead-note.md : FOUND (945 bytes)
+  troubleshooting-narrative.md : FOUND (1957 bytes)
+  week15-diagnosis.md : FOUND (2120 bytes)
+
+[SECRET SCAN]
+  WARNING: possible secret/token pattern found in week15-diagnosis.md — review before committing (pattern: passwd[[:space:]]*[:=][[:space:]]*[^[:space:]]+)
+
+Commit this file (evidence-report.txt) to your GitHub repo under week15-ansible-setup/.
+Screenshots of inventory, ping, and recap evidence are not checked above (binary/non-deterministic
+filenames) but are still required per the Submission Checklist.

@@ -1,0 +1,21 @@
+
+PLAY [Configure the CVNP internal web server] **********************************
+
+TASK [Gathering Facts] *********************************************************
+ok: [cvnp1606lab]
+
+TASK [Install nginx] ***********************************************************
+ok: [cvnp1606lab]
+
+TASK [Create the web root directory] *******************************************
+ok: [cvnp1606lab]
+
+TASK [Copy the custom index page] **********************************************
+ok: [cvnp1606lab]
+
+TASK [Ensure nginx is running and enabled] *************************************
+ok: [cvnp1606lab]
+
+PLAY RECAP *********************************************************************
+cvnp1606lab                : ok=5    changed=0    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
+

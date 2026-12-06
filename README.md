@@ -233,3 +233,14 @@ settings, and organize my documentation. I verified the commands and
 results myself on my lab VM. I can explain how Docker port mapping
 worked, why the named volume was used, and how an application listening
 on 127.0.0.1 can prevent outside connections from reaching it.
+
+Week 15
+
+I used Ansible to automate Linux server setup by installing nginx, deploying a webpage, managing permissions, 
+and verifying the service. I also tested the playbook a second time to confirm it made no changes.
+
+AI Usage
+I used AI during this lab to help understand how Ansible works, build the playbook, 
+and work through commands and errors as I went. I also used it to help organize my documentation. 
+I ran the playbook and verified the results myself on my Ubuntu lab machine.
+I can explain how the playbook works and how I verified that it could run again without making unnecessary changes.

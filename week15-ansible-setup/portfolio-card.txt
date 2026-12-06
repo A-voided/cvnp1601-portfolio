@@ -1,0 +1,2 @@
+I can use Ansible to automate Linux server setup by installing nginx, deploying web content, 
+managing file permissions and services, and verifying repeatable results through idempotent playbook runs.

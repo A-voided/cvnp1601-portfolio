@@ -1,0 +1,7 @@
+AI Usage
+
+I used ChatGPT during this lab to help understand Ansible setup, work through the inventory and playbook structure, 
+troubleshoot commands, and organize my documentation. I ran the commands and playbook on my Ubuntu lab machine and 
+checked the results myself, including verifying the nginx service, webpage response, and second playbook run.
+I can explain how the inventory, playbook tasks, Ansible modules, and idempotency work,and I can verify that the server 
+is configured correctly.
