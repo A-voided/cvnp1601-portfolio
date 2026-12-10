@@ -1,0 +1,21 @@
+
+PLAY [Prepare host and deploy final Docker web service] ************************
+
+TASK [Gathering Facts] *********************************************************
+ok: [cvnp1606lab]
+
+TASK [Install Docker and Python Docker SDK] ************************************
+ok: [cvnp1606lab]
+
+TASK [Ensure Docker is enabled and running] ************************************
+ok: [cvnp1606lab]
+
+TASK [Create persistent Docker volume] *****************************************
+ok: [cvnp1606lab]
+
+TASK [Deploy final Nginx web container] ****************************************
+ok: [cvnp1606lab]
+
+PLAY RECAP *********************************************************************
+cvnp1606lab                : ok=5    changed=0    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
+

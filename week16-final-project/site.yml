@@ -1,0 +1,49 @@
+
+---
+- name: Prepare host and deploy final Docker web service
+  hosts: web
+  become: true
+  gather_facts: true
+
+  vars:
+    container_name: final-web
+    container_image: nginx:1.25-alpine
+    host_port: "8081"
+    container_port: "80"
+    volume_name: final-web-data
+
+  tasks:
+    # Install Docker and the Python SDK required by Ansible.
+    - name: Install Docker and Python Docker SDK
+      ansible.builtin.apt:
+        name:
+          - docker.io
+          - python3-docker
+        state: present
+        update_cache: true
+        cache_valid_time: 3600
+
+    # Ensure Docker starts automatically after a host reboot.
+    - name: Ensure Docker is enabled and running
+      ansible.builtin.systemd:
+        name: docker
+        state: started
+        enabled: true
+
+    # Create persistent storage for the web service.
+    - name: Create persistent Docker volume
+      community.docker.docker_volume:
+        name: "{{ volume_name }}"
+        state: present
+
+    # Deploy the web container with explicit settings.
+    - name: Deploy final Nginx web container
+      community.docker.docker_container:
+        name: "{{ container_name }}"
+        image: "{{ container_image }}"
+        state: started
+        restart_policy: unless-stopped
+        published_ports:
+          - "{{ host_port }}:{{ container_port }}"
+        volumes:
+          - "{{ volume_name }}:/usr/share/nginx/html"
