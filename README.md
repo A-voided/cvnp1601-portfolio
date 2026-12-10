@@ -244,3 +244,14 @@ I used AI during this lab to help understand how Ansible works, build the playbo
 and work through commands and errors as I went. I also used it to help organize my documentation. 
 I ran the playbook and verified the results myself on my Ubuntu lab machine.
 I can explain how the playbook works and how I verified that it could run again without making unnecessary changes.
+
+Week 16 Portfolio card 
+
+This week I built a version-controlled Ansible deployment that prepares a Linux host, deploys an Nginx Docker container with persistent 
+storage and a restart policy, verifies it with Docker logs and curl, and documents rollback for another administrator.
+
+AI Usage Statement 
+I used AI to help understand Ansible tasks, organize the playbook, and write project documentation. 
+I ran the commands myself and verified the deployment using Ansible syntax checking, check mode, 
+two playbook runs, Docker inspection, container logs, and curl. I can explain how the playbook installs Docker, 
+creates the persistent volume, deploys the container, and how the second run showing changed=0 proves idempotency.

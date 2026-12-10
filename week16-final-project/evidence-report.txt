@@ -1,5 +1,5 @@
 === CVNP1601-W16 Evidence Report (FINAL PROJECT) ===
-Generated : 2026-12-10 23:25:10
+Generated : 2026-12-10 23:34:23
 Host      : cvnp1606lab
 Week      : 16
 Folder    : /home/james/cvnp1601-portfolio/week16-final-project
@@ -10,10 +10,12 @@ Folder    : /home/james/cvnp1601-portfolio/week16-final-project
 
 [CONTAINER RUNTIME — docker --version / docker ps -a]
   version : Docker version 29.1.3, build 29.1.3-0ubuntu3~24.04.2
-  docker ps -a failed: permission denied while trying to connect to the docker API at unix:///var/run/docker.sock
+  CONTAINER ID   IMAGE               COMMAND                  CREATED             STATUS             PORTS                                     NAMES
+  af16f6a6ee74   nginx:1.25-alpine   "/docker-entrypoint.…"   About an hour ago   Up About an hour   0.0.0.0:8081->80/tcp                      final-web
+  827b21d336df   nginx:1.25-alpine   "/docker-entrypoint.…"   2 weeks ago         Up 2 hours         0.0.0.0:8080->80/tcp, [::]:8080->80/tcp   helpdesk-web
 
 [GIT HISTORY — git log --oneline]
-  1 commit(s) found
+  55 commit(s) found
 
 [REQUIRED FILES]
   README.md : FOUND (4139 bytes)
